@@ -12,11 +12,11 @@
 
 ## 👨‍🚀 Tim Pengembang (Kelompok 1)
 
-| No | Nama Mahasiswa | NRP | Peran & Fokus Kontribusi |
-| :-: | :--- | :---: | :--- |
-| **1** | **Achmad Farid Maulana** | `5125521005` | Perancangan PRD, Dokumentasi & Sistem Gameplay |
-| **2** | **Kenzou El Phillio Marvelouse** | `5125521014` | Integrasi Unity XR, *Cutscene* Kabin ISS & *Airlock*, Sistem Orbit & Audio |
-| **3** | **Muhammad Renuki Koesworo** | `5125521029` | Desain UI Hologram, Aset 3D & Evaluasi Pengujian |
+| No | Nama Mahasiswa | NRP |
+| :-: | :--- | :---: |
+| **1** | **Achmad Farid Maulana** | `5125521005` |
+| **2** | **Kenzou El Phillio Marvelouse** | `5125521014` |
+| **3** | **Muhammad Renuki Koesworo** | `5125521029` |
 
 * 🎓 **Program Studi:** D3 Teknologi Multimedia Broadcasting — Departemen Teknologi Multimedia Kreatif
 * 🏛️ **Institusi:** Politeknik Elektronika Negeri Surabaya (PENS) PSDKU Lamongan (2026)
