@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9c6e0d32720464468d65de78fa2262e, type: 3}
+  m_Name: Data_Venus
+  m_EditorClassIdentifier: Assembly-CSharp::CelestialBodyDefinition
+  layer3DPrefab: {fileID: 5239897031089101926, guid: b159a8b99ad31814e9778c7cc67aa35b, type: 3}
+  bodyID: 2
+  bodyName: Venus
+  radius: 6.051 km
+  temperature: "~465 \xB0C"
+  orbitalPeriod: 225 hari
+  bodyType: Planet kebumian (berbatu)
+  mass: "4,867\xD710^24 kg (0,815\xD7 Bumi)"
+  gravity: "8,87 m/s\xB2 (0,9\xD7 Bumi)"
+  distanceFromSun: 108,2 juta km (0,72 SA)
+  rotationPeriod: 243 hari (mundur/retrograde)
+  moonsCount: 0 bulan
+  atmosphereComposition: Karbon dioksida (~96,5%), Nitrogen (~3,5%)
+  additionalFacts: Matahari terbit dari barat dan terbenam di timur karena arah rotasinya
+    yang terbalik.
+  uniqueDescription: Sering disebut "kembaran Bumi" karena ukurannya mirip, namun
+    memiliki atmosfer beracun tebal dengan efek rumah kaca ekstrem yang mampu melumerkan
+    timah.

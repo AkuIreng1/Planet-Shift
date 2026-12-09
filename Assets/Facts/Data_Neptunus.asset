@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9c6e0d32720464468d65de78fa2262e, type: 3}
+  m_Name: Data_Neptunus
+  m_EditorClassIdentifier: Assembly-CSharp::CelestialBodyDefinition
+  layer3DPrefab: {fileID: 2431486653555960815, guid: 68fabcbf02cffe443a979ba3d7dd3f60, type: 3}
+  bodyID: 8
+  bodyName: Neptunus
+  radius: 24.622 km
+  temperature: "~ -200 \xB0C (awan atas)"
+  orbitalPeriod: 165 tahun
+  bodyType: Raksasa es
+  mass: "1,024\xD710^26 kg (17,1\xD7 Bumi)"
+  gravity: "11,15 m/s\xB2 (1,14\xD7 Bumi)"
+  distanceFromSun: 4,5 miliar km (30 SA)
+  rotationPeriod: 16,1 jam
+  moonsCount: 16 bulan (terkonfirmasi)
+  atmosphereComposition: Hidrogen (80%), Helium (19%), Metana (1,5%)
+  additionalFacts: Planet paling berangin di tata surya, kecepatan badainya bisa
+    melebihi 2.000 km/jam (lebih cepat dari jet tempur).
+  uniqueDescription: Raksasa biru gelap yang terjauh dari Matahari. Keberadaannya
+    pertama kali ditemukan melalui prediksi matematika sebelum akhirnya diamati langsung
+    lewat teleskop.

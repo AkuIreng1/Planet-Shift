@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9c6e0d32720464468d65de78fa2262e, type: 3}
+  m_Name: Data_Matahari
+  m_EditorClassIdentifier: Assembly-CSharp::CelestialBodyDefinition
+  layer3DPrefab: {fileID: 7944049836730440416, guid: 6e8be5a4b75f38d498edc3906c0af924, type: 3}
+  bodyID: 0
+  bodyName: Matahari
+  radius: 696.340 km
+  temperature: "~15 juta \xB0C (inti)"
+  orbitalPeriod: ~230 juta tahun (mengelilingi Bimasakti)
+  bodyType: Bintang (Kataikuning / Tipe-G)
+  mass: "1,989 x 10^30 kg (333.000\xD7 Bumi)"
+  gravity: "274 m/s\xB2 (28\xD7 Bumi)"
+  distanceFromSun: 0 km (Pusat Tata Surya)
+  rotationPeriod: ~27 hari (di ekuator)
+  moonsCount: 0
+  atmosphereComposition: Hidrogen (~73%), Helium (~25%)
+  additionalFacts: Merupakan 99,8% dari total massa tata surya.
+  uniqueDescription: Bintang pusat tata surya yang memancarkan cahaya dan panas melalui
+    fusi nuklir, menjaga sistem tetap terikat oleh gaya gravitasinya yang masif.

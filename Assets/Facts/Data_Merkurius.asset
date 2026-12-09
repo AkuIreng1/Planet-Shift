@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9c6e0d32720464468d65de78fa2262e, type: 3}
+  m_Name: Data_Merkurius
+  m_EditorClassIdentifier: Assembly-CSharp::CelestialBodyDefinition
+  layer3DPrefab: {fileID: 8370447157997786866, guid: f0689ba199e714e46a8fb97ecb6ff4ec, type: 3}
+  bodyID: 1
+  bodyName: Merkurius
+  radius: 2.439 km
+  temperature: "430 \xB0C (siang), -180 \xB0C (malam)"
+  orbitalPeriod: 88 hari
+  bodyType: Planet kebumian (berbatu)
+  mass: "3,30\xD710^23 kg (0,055\xD7 Bumi)"
+  gravity: "3,7 m/s\xB2 (0,38\xD7 Bumi)"
+  distanceFromSun: 57,9 juta km (0,39 SA)
+  rotationPeriod: 58,6 hari
+  moonsCount: 0 bulan
+  atmosphereComposition: Eksosfer sangat tipis (O, Na, H, He)
+  additionalFacts: Permukaan penuh kawah mirip Bulan; siang sangat panas, malam sangat
+    dingin
+  uniqueDescription: Planet terkecil; satu hari surya di sana (176 hari Bumi) lebih
+    lama dari satu tahunnya.

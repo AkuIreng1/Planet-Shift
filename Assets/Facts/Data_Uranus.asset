@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9c6e0d32720464468d65de78fa2262e, type: 3}
+  m_Name: Data_Uranus
+  m_EditorClassIdentifier: Assembly-CSharp::CelestialBodyDefinition
+  layer3DPrefab: {fileID: 40880703171088249, guid: 280c06afe34d01049a490079332aaaf4, type: 3}
+  bodyID: 7
+  bodyName: Uranus
+  radius: 25.362 km
+  temperature: "~ -195 \xB0C (awan atas)"
+  orbitalPeriod: 84 tahun
+  bodyType: Raksasa es
+  mass: "8,681\xD710^25 kg (14,5\xD7 Bumi)"
+  gravity: "8,69 m/s\xB2 (0,89\xD7 Bumi)"
+  distanceFromSun: 2,87 miliar km (19,2 SA)
+  rotationPeriod: 17,2 jam (mundur/retrograde)
+  moonsCount: 28 bulan (terkonfirmasi)
+  atmosphereComposition: Hidrogen (83%), Helium (15%), Metana (2%)
+  additionalFacts: Mengalami kemiringan sumbu ekstrem (97,7 derajat), membuatnya
+    seolah "menggelinding" dalam lintasan orbitnya.
+  uniqueDescription: Planet pertama yang ditemukan dengan teleskop modern. Tampilannya
+    berwarna cyan/biru pucat yang dihasilkan dari kandungan gas metana di awan luarnya.

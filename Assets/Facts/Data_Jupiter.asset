@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9c6e0d32720464468d65de78fa2262e, type: 3}
+  m_Name: Data_Jupiter
+  m_EditorClassIdentifier: Assembly-CSharp::CelestialBodyDefinition
+  layer3DPrefab: {fileID: 1636102668090135439, guid: 0cf6b08bb9700ca4ca9e48b32c1a5b36, type: 3}
+  bodyID: 5
+  bodyName: Jupiter
+  radius: 69.911 km
+  temperature: "~ -110 \xB0C (awan atas)"
+  orbitalPeriod: 11,8 tahun
+  bodyType: Raksasa gas
+  mass: "1,898\xD710^27 kg (317,8\xD7 Bumi)"
+  gravity: "24,79 m/s\xB2 (2,53\xD7 Bumi)"
+  distanceFromSun: 778,5 juta km (5,2 SA)
+  rotationPeriod: 9,9 jam
+  moonsCount: 95 bulan (terkonfirmasi)
+  atmosphereComposition: Hidrogen (~89%), Helium (~10%)
+  additionalFacts: Melindungi Bumi dengan cara menarik asteroid dan komet menggunakan
+    gravitasinya yang luar biasa besar.
+  uniqueDescription: Planet terbesar di tata surya dengan ciri khas "Bintik Merah
+    Raksasa", sebuah badai raksasa yang ukurannya lebih besar dari Bumi dan telah
+    berkecamuk ratusan tahun.

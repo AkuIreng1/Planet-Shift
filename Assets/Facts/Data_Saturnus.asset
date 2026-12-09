@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9c6e0d32720464468d65de78fa2262e, type: 3}
+  m_Name: Data_Saturnus
+  m_EditorClassIdentifier: Assembly-CSharp::CelestialBodyDefinition
+  layer3DPrefab: {fileID: 2184457195775683028, guid: 2b5cbff2623ae8c4da953b9a4dee5681, type: 3}
+  bodyID: 6
+  bodyName: Saturnus
+  radius: 58.232 km
+  temperature: "~ -140 \xB0C (awan atas)"
+  orbitalPeriod: 29,4 tahun
+  bodyType: Raksasa gas
+  mass: "5,683\xD710^26 kg (95,1\xD7 Bumi)"
+  gravity: "10,44 m/s\xB2 (1,06\xD7 Bumi)"
+  distanceFromSun: 1,43 miliar km (9,5 SA)
+  rotationPeriod: 10,7 jam
+  moonsCount: 146 bulan (terkonfirmasi)
+  atmosphereComposition: Hidrogen (~96%), Helium (~3%)
+  additionalFacts: Planet dengan kepadatan paling rendah; jika ada bak air raksasa
+    di ruang angkasa, Saturnus akan mengapung di atasnya.
+  uniqueDescription: Dikenal sebagai "Perhiasan Tata Surya" karena memiliki sistem
+    cincin paling terang dan lebar yang terbuat dari debu, batu, dan miliaran pecahan
+    es.
